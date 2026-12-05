@@ -383,3 +383,59 @@ footer a {
         scroll-behavior: auto;
     }
 }
+
+/* Donation buttons */
+
+#support {
+    text-align: center;
+}
+
+.donations {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+.donation-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 24px;
+    min-width: 220px;
+    border-radius: 6px;
+    color: white;
+    font-weight: 700;
+    text-decoration: none;
+    transition: transform 0.2s, opacity 0.2s;
+}
+
+.donation-button:hover {
+    transform: translateY(-2px);
+    opacity: 0.9;
+}
+
+.donation-button:active {
+    transform: scale(0.98);
+}
+
+.venmo {
+    background: #008CFF;
+}
+
+.gofundme {
+    background: #008748;
+}
+
+@media (max-width: 600px) {
+    .donations {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .donation-button {
+        width: 100%;
+        max-width: 340px;
+    }
+}
